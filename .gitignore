@@ -67,3 +67,20 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# PlatformIO build artifacts and dependencies
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code IDE configurations
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
